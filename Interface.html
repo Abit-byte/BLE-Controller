@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>HM-10 BLE Overview</title>
+	<link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body id="domBody">
+	<page id="overviewPage">
+		<div class="main_container">
+			<Section class="overview_section">
+				<div class="device_info_div">
+					<h1>HM-10 BLE Controller</h1>
+					<div class="status_div">
+						<span class="statusPoint"></span>
+						<p class="status">Status: Disconnected</p>
+					</div>
+					<br />
+					<hr />
+					<br />
+					<div class="connection_div">
+						<div class="device_name_div">
+							<label for='deviceNameInput'>Name:</label>
+							<input type="text" id="deviceNameInput" placeholder="Enter device name" value="HMSoft">
+						</div>
+						<button id="connectBtn">Connect</button>
+					</div>
+				</div>
+				<button id="goToControllerBtn">Go to Controller</button>
+			</Section>
+
+			<section class="terminal_section">
+				<div class="terminal_header">
+					<h1>Terminal</h1>
+					<button id="clearBtn">Clear</button>
+				</div>
+				<div id="terminalOutput">
+				</div>
+				<div class="terminal_footer">
+					<input type="text" id="dataInput" placeholder="Enter data to send...">
+					<button id="sendBtn" disabled>Send</button>
+				</div>
+			</section>
+		</div>
+	</page>
+
+	<page id="controllerPage">
+		<div class="main_container">
+			<header class="controller_header">
+				<button id="goToOverviewBtn">Go to overview</button>
+				<div>
+					<label for="controllerSizeInput">Button size:</label>
+					<input type="range" id="controllerSizeInput" min="30" max="100" step='1'>
+				</div>
+
+				<div class="status_div">
+					<span class="statusPoint"></span>
+					<p class="status">Status: Disconnected</p>
+				</div>
+			</header>
+
+			<section id="controller_section">
+				<div class="leftBtns_div">
+					<button class="controller_Btn" id="forwardBtn">
+						<img class="svg_icon" src="assets/svg/keyboard_arrow_up.svg" alt="W">
+					</button>
+					<button class="controller_Btn" id="leftBtn">
+						<img class="svg_icon" src="assets/svg/keyboard_arrow_left.svg" alt="A">
+					</button>
+					<button class="controller_Btn" id="backwardBtn">
+						<img class="svg_icon" src="assets/svg/keyboard_arrow_down.svg" alt="S">
+					</button>
+					<button class="controller_Btn" id="rightBtn">
+						<img class="svg_icon" src="assets/svg/keyboard_arrow_right.svg" alt="D">
+					</button>
+				</div>
+				<div class="rightBtns_div">
+					<button class="controller_Btn" id="ABtn">A</button>
+					<button class="controller_Btn" id="XBtn">X</button>
+					<button class="controller_Btn" id="BBtn">B</button>
+					<button class="controller_Btn" id="YBtn">Y</button>
+				</div>
+			</section>
+
+			<button id="turnControllerBtn">Turn Screen</button>
+		</div>
+	</page>
+
+	<script src="/assets/script.js"></script>
+</body>
+
+</html>
