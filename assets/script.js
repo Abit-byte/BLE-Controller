@@ -140,9 +140,9 @@ turnController = () => {
 updateControllerSize = () => {
     controllerSize = document.getElementById('controllerSizeInput').value;
     document.querySelectorAll('.controller_Btn').forEach(button => {
-        button.style.width = `${controllerSize/10}vw`;
-        button.style.height = `${controllerSize/10}vw`;
-        button.style.fontSize = `${controllerSize/10 * 0.6}vw`;
+        button.style.width = `${controllerSize * 2}px`;
+        button.style.height = `${controllerSize * 2}px`;
+        button.style.fontSize = `${controllerSize * 1.5}px`;
     });
     document.querySelectorAll('.controller_Btn .svg_icon').forEach(icon => {
         icon.style.width = `${controllerSize/12}vw`;

@@ -13,6 +13,7 @@
 }
 
 button {
+    font-size: clamp(1rem, 4vw, 1.5rem);
     border-radius: 100vw;
     padding: 10px 20px;
     background-color: #1c1a27;
@@ -24,6 +25,7 @@ button:enabled:hover {
 }
 
 input[type="text"] {
+    font-size: clamp(1.5rem, 4vw, 1rem);
     padding: 10px 15px;
     border-radius: 10px;
     background-color: #1c1a27;
@@ -51,6 +53,18 @@ input[type="range"]::-webkit-slider-thumb {
 hr {
     border-radius: 100px;
     border: 1px solid #ffffff;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw, 2rem);
+}
+
+p {
+    font-size: clamp(1.5rem, 4vw, 1rem);
+}
+
+label {
+    font-size: clamp(1.5rem, 4vw, 1rem);
 }
 
 #overviewPage {
@@ -193,6 +207,14 @@ hr {
     gap: 10px;
 }
 
+#controllerSizeInput {
+    width: auto;
+}
+
+#controllerSizeInput h1 {
+    font-size: clamp(1.8rem, 4vw, 2rem);
+}
+
 #controller_section {
     width: fit-content;
     height: fit-content;
@@ -317,5 +339,10 @@ hr {
 
     .terminal_section {
         width: 100%;
+    }
+
+    .controller_Btn {
+        width: 20vw;
+        height: 20vw;
     }
 }
